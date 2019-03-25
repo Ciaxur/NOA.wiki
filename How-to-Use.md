@@ -2,7 +2,7 @@
 
 The project uses [GulpJS](https://gulpjs.com/) to do the building automatically so it all comes down to a few commands. That said, you must be comfortable with using a [CLI](https://www.w3schools.com/whatis/whatis_cli.asp).
 
-## Build Prerequisites
+### Build Prerequisites
 In order to build the NOA Project, you will need a few tools
 
 - [Git](https://git-scm.com/)
@@ -12,21 +12,21 @@ In order to build the NOA Project, you will need a few tools
 - [VSCode](https://code.visualstudio.com/), this is `RECOMMENDED` to keep all settings and styles in check
    - Could use **Atom** or anything else but you are responsible for keeping to the Style of the Code
 
-## Background Knowledge
+### Background Knowledge
 Knowledge required to Contribute to this program is plain and simple:
 - [TypeScript](https://www.typescriptlang.org/), `REQUIRED`
 - [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [ElectronJS](https://electronjs.org/), `RECOMMENDED`
 - [GulpJS](https://gulpjs.com/), `OPTIONAL`
 
-## Getting the Resources
+### Getting the Resources
 First you need to Fork the [NOA Repository](https://github.com/Ciaxur/NOA), then clone it locally.
 
 ``` bash
 git clone https://github.com/<<<your-github-account>>>/NOA.git
 ```
 
-## Build & Run
+### Build & Run
 ``` bash
 npm install                 # Install Dependencies
 npm run build               # Build NOA Application
